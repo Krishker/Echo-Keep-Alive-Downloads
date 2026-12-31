@@ -1,6 +1,8 @@
 # Echo Keep-Alive
 
-**Echo Keep-Alive** helps maintain an active Bluetooth audio connection to a paired Amazon Echo device by keeping an audio stream active.
+**Echo Keep-Alive** is a Windows utility designed to help maintain an active Bluetooth audio connection between a Windows PC and a paired Amazon Echo speaker.
+
+If you use an Amazon Echo as a Bluetooth speaker with Windows, Echo Keep-Alive helps keep the audio stream active. It is intended for users looking for a way to keep a Bluetooth audio connection active rather than allowing the audio stream to become idle.
 
 ## Download
 
@@ -10,7 +12,13 @@
 - [Download SHA-256 checksums](https://github.com/Krishker/Echo-Keep-Alive-Downloads/releases/download/v1.0.0/SHA256SUMS.txt)
 - [View release details](https://github.com/Krishker/Echo-Keep-Alive-Downloads/releases/tag/v1.0.0)
 
-The official downloadable package is the Windows ZIP listed above. GitHub may also display automatically generated source-code archives for this distribution repository. Those archives are not the official application installer.
+The official downloadable application package is the Windows ZIP listed above. GitHub may also display automatically generated source-code archives for this distribution repository. Those archives are not the official application package.
+
+## What Echo Keep-Alive does
+
+- Helps maintain an active Bluetooth audio stream.
+- Is designed for Windows PCs paired with compatible Amazon Echo Bluetooth speakers.
+- Provides a simple utility for users who want to keep their Bluetooth audio connection active.
 
 ## System requirements
 
